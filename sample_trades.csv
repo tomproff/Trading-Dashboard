@@ -1,0 +1,4 @@
+timestamp,pair,side,qty,price,pnl
+2025-07-01 09:00:00,EURUSD,long,1,1.07340,120
+2025-07-02 10:00:00,GBPUSD,short,1,1.27400,-40
+2025-07-03 11:00:00,US30,long,1,39123,350
